@@ -9,161 +9,151 @@ author_profile: true
 ---
 
 <div class="wordwrap">
-You can also find my articles on 
+  You can also find my articles on
   <a href="https://scholar.google.com/citations?user=pS_XDH4AAAAJ&hl=it" target="_blank">
-  my Google Scholar profile
+    my Google Scholar profile
   </a>.
 </div>
 
 <h2>Journal articles</h2><hr />
 
-<ol>
+<ol reversed start="12">
+
   <li>
-    <strong>
-      Immigrant proportion and ethno-linguistic diversity in the classroom: 
-      consequences for children’s well-being, social integration, and academic competencies
-    </strong>
-    (with Moris Triventi).<br />
-    <em>Journal of Ethnic and Migration Studies</em>, 2023.<br />
-    <a href="https://www.tandfonline.com/doi/abs/10.1080/1369183X.2023.2199136" target="_blank">
-      Link
-    </a>
+    Elisa Sbalchiero, Francesco Balzaretti,
+    <strong>Emanuele Fedeli</strong>, and Moris Triventi. 2026.
+    "School Environments, Track Placement, and Achievement Gains:
+    Identifying the Drivers of the Academic Track Advantage in Italy."
+    <em>Research Square</em>, Preprint.
+    <a href="https://doi.org/10.21203/rs.3.rs-8750598/v1" target="_blank">
+      DOI: 10.21203/rs.3.rs-8750598/v1
+    </a>.
   </li>
 
   <li>
-    <strong>
-      The effect of grading standards on educational competences in Italy
-    </strong>
-    (with Ilaria Lievore and Moris Triventi).<br />
-    <em>Social Science Research</em>, 2024.<br />
-    <a href="https://www.sciencedirect.com/science/article/pii/S0049089X24001078" target="_blank">
-      Link
-    </a>
+    <strong>Emanuele Fedeli</strong> and Gabriele Mari. 2026.
+    "Child Penalties and Public Childcare Shortages under Fiscal Austerity."
+    <em>WorkINPS Papers Series</em>, No. 115.
+    <a href="https://www.inps.it/content/dam/inps-site/pdf/dati-analisi-bilanci/attivita-ricerca/visitinps-scholars/2026/WIP_115_FEDELI_MARI.pdf" target="_blank">
+      Full text
+    </a>.
+    Under review at <em>European Sociological Review</em>
+    (first round).
   </li>
 
   <li>
-    <strong>
-      Social inequalities in school track choice: The relative importance of primary, secondary and tertiary effects
-    </strong>
-    (with Moris Triventi).<br />
-    <em>European Societies</em>, 2025.<br />
-    <a href="https://direct.mit.edu/euso/article/doi/10.1162/euso.a.35/131660/The-geography-of-social-background-inequalities-in" target="_blank">
-      Link
-    </a>
+    Moris Triventi, <strong>Emanuele Fedeli</strong>,
+    Andrea Pietrolucci, and Nathalie Vigna. 2026.
+    "Inequality of Educational Opportunities by Social Background:
+    Geographical Variations and Contextual Drivers in Italy."
+    <em>European Sociological Review</em>, forthcoming.
+    Available on request.
+    Impact Factor: 3.3.
   </li>
 
   <li>
-    <strong>
-      Le disuguaglianze territoriali in Italia. Un'analisi delle differenze economiche, demografiche e socio-culturali tra Aree Interne e Centrali
-    </strong>
-    (with Sara Fiasconaro and Moris Triventi).<br />
-    <em>Rivista Italiana di Sociologia</em>, 2025.<br />
-    <a href="https://www-rivisteweb-it.pros2.lib.unimi.it/doi/10.1423/114160" target="_blank">
-      Link
-    </a>
+    Giulia Corti and <strong>Emanuele Fedeli</strong>. 2026.
+    "Infrastructures and Mortality in Italy at the End of the 19th Century."
+    <em>Historical Life Course Studies</em>.
+    <a href="https://doi.org/10.52024/hlcs23804" target="_blank">
+      DOI: 10.52024/hlcs23804
+    </a>.
+    CiteScore: 2.9 (Q1 in History).
   </li>
 
   <li>
-    <strong>
-      Revisiting the geography of grading standards: Evidence from Italian provinces
-    </strong>
-    (Emanuele Fedeli).<br />
-    <em>Quality and Quantity</em>, 2026.<br />
-    <a href="https://link.springer.com/article/10.1007/s11135-026-02655-8" target="_blank">
-      Link
-    </a>
+    Moris Triventi, Ilaria Lievore, and
+    <strong>Emanuele Fedeli</strong>. 2026.
+    "Why Do Girls Receive Better Grades in School?
+    The Role of Students’ Competencies, Personality Traits,
+    School-Related Attitudes, and Behaviour."
+    <em>Oxford Review of Education</em>.
+    <a href="https://doi.org/10.1080/03054985.2026.2685504" target="_blank">
+      DOI: 10.1080/03054985.2026.2685504
+    </a>.
+    Impact Factor: 2.1.
   </li>
 
   <li>
-    <strong>
-     Multicultural Schools and Second Language Proficiency: Does Classroom Linguistic Diversity Enhance English Competencies?
-    </strong>
-    (with Michael Zaslavsky and Moris Triventi).<br />
-    <em>Journal of International Migration and Integration</em>, 2026.<br />
-    <a href="https://link.springer.com/article/10.1007/s12134-025-01345-y" target="_blank">
-      Link
-    </a>
-  </li>
-  
-
-  <li>
-    <strong>
-      Mapping inequality of educational opportunity in Italy across micro-areas: a machine learning approach
-    </strong>
-    (with Paolo Brunori and Moris Triventi).<br />
-    <em>Social Indicators Research</em>, 2026.<br />
-    <a href="https://link.springer.com/article/10.1007/s11205-025-03788-3" target="_blank">
-      Link
-    </a>
-  </li>
-
-<li>
-  <strong>
-    Why do girls receive better grades in school? The role of students’ competencies, personality traits, school-related attitudes, and behaviour.
-  </strong>
-  (with Moris Triventi, Ilaria Lievore, and Mona Dian).<br />
-  <em>Oxford Review of Education</em>, Forthcoming, 2026.
-</li>
-
-<li>
-  <strong>
-    Mapping the Roots of Healthcare Inequalities in Post-Unification Italy: Geographical Accessibility and Territorial Disparities.
-  </strong>
-  (with Giulia Corti).<br />
-  <em>Historical Life Course Studies</em>, Forthcoming, 2026.
-</li>
-
-<li>
-  <strong>
-    Inequality of Educational Opportunities by Social Background: Geographical Variations and Contextual Drivers in Italy.
-  </strong>
-  (with Moris Triventi, Andrea Pietrolucci, and Nathalie Vigna).<br />
-  <em>European Sociological Review</em>, Conditionally Accepted, 2026.
-</li>
-</ol>
-
-<h2>Books</h2><hr />
-
-<ol>
-  <li>
-    <em>Implicit dropout and peer effects</em>.<br />
-    Chapter 6 in 
-    <em>
-      La scuola che legge sé stessa. Il valore dei dati e della ricerca educativa 
-      per l’analisi e il contrasto della dispersione scolastica
-    </em>, 
-    edited by Veronica Mobilio. Il Mulino.
+    <strong>Emanuele Fedeli</strong>. 2026.
+    "Revisiting Grading Standards Across Geographic Units:
+    Evidence from Italian Provinces."
+    <em>Quality &amp; Quantity</em>.
+    <a href="https://doi.org/10.1007/s11135-026-02655-8" target="_blank">
+      DOI: 10.1007/s11135-026-02655-8
+    </a>.
   </li>
 
   <li>
-    <em>Educational poverty across municipalities</em>
-    (with Andrea Pietrolucci and Moris Triventi).<br />
-    Chapter 2 in 
-    <em>
-      La scuola che legge sé stessa. Il valore dei dati e della ricerca educativa 
-      per l’analisi e il contrasto della dispersione scolastica
-    </em>, 
-    edited by Veronica Mobilio. Il Mulino.
+    Paolo Brunori, <strong>Emanuele Fedeli</strong>,
+    and Moris Triventi. 2026.
+    "An Atlas of Educational Inequality in Italy:
+    Outcomes, Disparities and Opportunities."
+    <em>Social Indicators Research</em> 181(2):65.
+    <a href="https://doi.org/10.1007/s11205-025-03788-3" target="_blank">
+      DOI: 10.1007/s11205-025-03788-3
+    </a>.
+    Impact Factor: 2.8.
   </li>
 
   <li>
-    <em>Education in Sardinia between Native and Migrant Students: A Territorial and Comparative Analysis</em>
-    [<em>Istruzione in Sardegna tra autoctoni e studenti migranti: un’analisi territoriale e comparativa</em>].<br />
-    In 
-    <em>3° Rapporto Sardegna e il Mediterraneo</em>, 
-    edited by Marco Calaresu, Michela Cordeddu, Patrizia Manduchi, Giovanni Sistu, Stefano Usai. 
-    ISPROM – Istituto di Studi e Programmi per il Mediterraneo, 2025.<br />
-    ISBN: 978-88-3312-199-4 – e-ISBN: 978-88-3312-198-7
+    Michael Zaslavsky, <strong>Emanuele Fedeli</strong>,
+    and Moris Triventi. 2026.
+    "Multicultural Schools and Second Language Proficiency:
+    Does Classroom Linguistic Diversity Enhance English Competencies?"
+    <em>Journal of International Migration and Integration</em>.
+    <a href="https://doi.org/10.1007/s12134-025-01345-y" target="_blank">
+      DOI: 10.1007/s12134-025-01345-y
+    </a>.
+    Impact Factor: 3.1.
   </li>
 
   <li>
-    <em>A descriptive assessment of grading standards across schools</em>.<br />
-    Chapter 6 in 
-    <em>
-      Students: Inequalities and Inclusion – VIII Seminar INVALSI Data: 
-      A Tool for Teaching and Scientific Research
-    </em>, 
-    edited by Patrizia Falzetti. 2026.<br />
-    ISBN: 9788835180791 – e-ISBN Open Access: 9788835184676
+    Moris Triventi and <strong>Emanuele Fedeli</strong>. 2025.
+    "The Geography of Social Background Inequalities in
+    Educational Opportunities: A Within-Country Study."
+    <em>European Societies</em>, 1–41.
+    <a href="https://doi.org/10.1162/euso.a.35" target="_blank">
+      DOI: 10.1162/euso.a.35
+    </a>.
+    Impact Factor: 5.9.
   </li>
+
+  <li>
+    Sara Fiasconaro, Moris Triventi, and
+    <strong>Emanuele Fedeli</strong>. 2024.
+    "Le disuguaglianze territoriali in Italia. Un’analisi delle
+    differenze economiche, demografiche e socio-culturali
+    tra Aree Interne e Centrali."
+    <em>Rassegna Italiana di Sociologia</em> (3):543–578.
+    <a href="https://doi.org/10.1423/114160" target="_blank">
+      DOI: 10.1423/114160
+    </a>.
+  </li>
+
+  <li>
+    Ilaria Lievore, <strong>Emanuele Fedeli</strong>,
+    and Moris Triventi. 2024.
+    "The Stricter the Better? The Impact of Early Teacher
+    Grading Standards on Students’ Competences Development
+    and Academic Track Enrollment."
+    <em>Social Science Research</em> 124:103085.
+    <a href="https://doi.org/10.1016/j.ssresearch.2024.103085" target="_blank">
+      DOI: 10.1016/j.ssresearch.2024.103085
+    </a>.
+    Impact Factor: 3.5.
+  </li>
+
+  <li>
+    <strong>Emanuele Fedeli</strong> and Moris Triventi. 2024.
+    "Immigrant Proportion and Ethno-Linguistic Diversity
+    in the Classroom: Consequences for Children’s Well-Being,
+    Social Integration, and Academic Competencies."
+    <em>Journal of Ethnic and Migration Studies</em> 50(6):1508–1529.
+    <a href="https://doi.org/10.1080/1369183X.2023.2199136" target="_blank">
+      DOI: 10.1080/1369183X.2023.2199136
+    </a>.
+    Impact Factor: 3.1.
+  </li>
+
 </ol>
