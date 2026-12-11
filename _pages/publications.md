@@ -157,3 +157,108 @@ author_profile: true
   </li>
 
 </ol>
+
+<h2>Published book chapters</h2><hr />
+
+<ol reversed="reversed" start="8" style="list-style-type: decimal;">
+
+  <li value="8">
+    <strong>Emanuele Fedeli</strong> and Moris Triventi. 2026.
+    "Reforming Education in Italy: Achievements, Shortcomings,
+    and Future Directions."
+    In <em>Bridging the Gap: Educational Inequality and Policy
+    Interventions for Europe’s Youth</em>,
+    edited by Yekaterina Chzhen, Jennifer Symonds,
+    Ilyar Heydari Barardehi, and Neil Kaye.
+    UCL Press.
+  </li>
+
+  <li value="7">
+    Elisa Sbalchiero, Sara Fiasconaro, and
+    <strong>Emanuele Fedeli</strong>. 2026.
+    "Educational Pathways and School Outcomes of First-
+    and Second-Generation Students in Italy"
+    [Percorsi formativi ed esiti scolastici delle prime
+    e seconde generazioni in Italia].
+    In <em>Disuguaglianze di istruzione: Tendenze,
+    meccanismi e conseguenze</em>,
+    edited by Moris Triventi and Guido Salza.
+    Il Mulino.
+  </li>
+
+  <li value="6">
+    <strong>Emanuele Fedeli</strong>, Emmanuele Pavolini,
+    and Stefani Scherer. 2026.
+    "Early Childhood Education and Care in Italy:
+    Relevance and Territorial Disparities"
+    [Educazione e cura per la prima infanzia in Italia:
+    rilevanza e divari territoriali].
+    In <em>Disuguaglianze di istruzione: Tendenze,
+    meccanismi e conseguenze</em>,
+    edited by Moris Triventi and Guido Salza.
+    Il Mulino.
+  </li>
+
+  <li value="5">
+    <strong>Emanuele Fedeli</strong> and Andrea Pietrolucci. 2026.
+    "A New Geography of Gender Gaps in Italy"
+    [Una nuova geografia dei divari di genere in Italia].
+    In <em>Disuguaglianze di istruzione: Tendenze,
+    meccanismi e conseguenze</em>,
+    edited by Moris Triventi and Guido Salza.
+    Il Mulino.
+  </li>
+
+  <li value="4">
+    <strong>Emanuele Fedeli</strong>. 2026.
+    "A Descriptive Assessment of Grading Standards Across."
+    Chapter 6 in <em>Students: Inequalities and Inclusion.
+    VIII Seminar – INVALSI Data: A Tool for Teaching
+    and Scientific Research</em>,
+    edited by Patrizia Falzetti.
+    ISBN: 9788835180791.
+    Open Access e-ISBN: 9788835184676.
+  </li>
+
+  <li value="3">
+    <strong>Emanuele Fedeli</strong>. 2025.
+    "Education in Sardinia between Native and Migrant Students:
+    A Territorial and Comparative Analysis"
+    [Istruzione in Sardegna tra autoctoni e studenti migranti:
+    un’analisi territoriale e comparativa].
+    In <em>3° Rapporto Sardegna e il Mediterraneo</em>,
+    edited by Marco Calaresu, Michela Cordeddu,
+    Patrizia Manduchi, Giovanni Sistu, and Stefano Usai.
+    ISPROM – Istituto di Studi e Programmi per il Mediterraneo.
+    ISBN: 978-88-3312-199-4.
+    e-ISBN: 978-88-3312-198-7.
+  </li>
+
+  <li value="2">
+    Moris Triventi, <strong>Emanuele Fedeli</strong>,
+    and Andrea Pietrolucci. 2025.
+    "Hidden Inequalities: Implicit School Dropout
+    and Territorial Context"
+    [Disuguaglianze sommerse: dispersione scolastica
+    implicita e contesto territoriale].
+    Chapter 2 in <em>La scuola che legge sé stessa.
+    Il valore dei dati e della ricerca educativa
+    per l’analisi e il contrasto della dispersione scolastica</em>,
+    edited by Veronica Mobilio.
+    Il Mulino.
+    ISBN: 978-88-15-39455-2.
+  </li>
+
+  <li value="1">
+    <strong>Emanuele Fedeli</strong>. 2025.
+    "Implicit Dropout and Peer Effects"
+    [L’impatto dei pari sulla dispersione implicita].
+    Chapter 6 in <em>La scuola che legge sé stessa.
+    Il valore dei dati e della ricerca educativa
+    per l’analisi e il contrasto della dispersione scolastica</em>,
+    edited by Veronica Mobilio.
+    Il Mulino.
+    ISBN: 978-88-15-39455-2.
+  </li>
+
+</ol>
