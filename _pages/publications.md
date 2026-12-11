@@ -17,9 +17,9 @@ author_profile: true
 
 <h2>Journal articles</h2><hr />
 
-<ol reversed start="12">
+<ol reversed="reversed" start="12" style="list-style-type: decimal;">
 
-  <li>
+  <li value="12">
     Elisa Sbalchiero, Francesco Balzaretti,
     <strong>Emanuele Fedeli</strong>, and Moris Triventi. 2026.
     "School Environments, Track Placement, and Achievement Gains:
@@ -30,7 +30,7 @@ author_profile: true
     </a>.
   </li>
 
-  <li>
+  <li value="11">
     <strong>Emanuele Fedeli</strong> and Gabriele Mari. 2026.
     "Child Penalties and Public Childcare Shortages under Fiscal Austerity."
     <em>WorkINPS Papers Series</em>, No. 115.
@@ -41,7 +41,7 @@ author_profile: true
     (first round).
   </li>
 
-  <li>
+  <li value="10">
     Moris Triventi, <strong>Emanuele Fedeli</strong>,
     Andrea Pietrolucci, and Nathalie Vigna. 2026.
     "Inequality of Educational Opportunities by Social Background:
@@ -51,7 +51,7 @@ author_profile: true
     Impact Factor: 3.3.
   </li>
 
-  <li>
+  <li value="9">
     Giulia Corti and <strong>Emanuele Fedeli</strong>. 2026.
     "Infrastructures and Mortality in Italy at the End of the 19th Century."
     <em>Historical Life Course Studies</em>.
@@ -61,7 +61,7 @@ author_profile: true
     CiteScore: 2.9 (Q1 in History).
   </li>
 
-  <li>
+  <li value="8">
     Moris Triventi, Ilaria Lievore, and
     <strong>Emanuele Fedeli</strong>. 2026.
     "Why Do Girls Receive Better Grades in School?
@@ -74,7 +74,7 @@ author_profile: true
     Impact Factor: 2.1.
   </li>
 
-  <li>
+  <li value="7">
     <strong>Emanuele Fedeli</strong>. 2026.
     "Revisiting Grading Standards Across Geographic Units:
     Evidence from Italian Provinces."
@@ -84,7 +84,7 @@ author_profile: true
     </a>.
   </li>
 
-  <li>
+  <li value="6">
     Paolo Brunori, <strong>Emanuele Fedeli</strong>,
     and Moris Triventi. 2026.
     "An Atlas of Educational Inequality in Italy:
@@ -96,7 +96,7 @@ author_profile: true
     Impact Factor: 2.8.
   </li>
 
-  <li>
+  <li value="5">
     Michael Zaslavsky, <strong>Emanuele Fedeli</strong>,
     and Moris Triventi. 2026.
     "Multicultural Schools and Second Language Proficiency:
@@ -108,7 +108,7 @@ author_profile: true
     Impact Factor: 3.1.
   </li>
 
-  <li>
+  <li value="4">
     Moris Triventi and <strong>Emanuele Fedeli</strong>. 2025.
     "The Geography of Social Background Inequalities in
     Educational Opportunities: A Within-Country Study."
@@ -119,7 +119,7 @@ author_profile: true
     Impact Factor: 5.9.
   </li>
 
-  <li>
+  <li value="3">
     Sara Fiasconaro, Moris Triventi, and
     <strong>Emanuele Fedeli</strong>. 2024.
     "Le disuguaglianze territoriali in Italia. Un’analisi delle
@@ -131,7 +131,7 @@ author_profile: true
     </a>.
   </li>
 
-  <li>
+  <li value="2">
     Ilaria Lievore, <strong>Emanuele Fedeli</strong>,
     and Moris Triventi. 2024.
     "The Stricter the Better? The Impact of Early Teacher
@@ -144,7 +144,7 @@ author_profile: true
     Impact Factor: 3.5.
   </li>
 
-  <li>
+  <li value="1">
     <strong>Emanuele Fedeli</strong> and Moris Triventi. 2024.
     "Immigrant Proportion and Ethno-Linguistic Diversity
     in the Classroom: Consequences for Children’s Well-Being,
